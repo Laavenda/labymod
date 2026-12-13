@@ -1,0 +1,91 @@
+{
+  "server_name": "laavenda",
+  "nice_name": "Laavenda",
+  "direct_ip": "laavenda.de",
+  "supported_languages": [
+    "de",
+    "en"
+  ],
+  "social": {
+    "web": "https://laavenda.de",
+    "web_shop": "https://shop.laavenda.de",
+    "web_support": "https://laavenda.de/faq",
+    "twitter": "laavendade",
+    "tiktok": "laavendade",
+    "youtube": "https://www.youtube.com/@laavendade",
+    "discord": "https://discord.gg/HXSgxcVYtB"
+  },
+  "gamemodes": {
+    "bedwars": {
+      "name": "Bedwars",
+      "color": "#FF5555",
+      "url": "https://laavenda.de/leaderboard/bedwars",
+      "command": "/games bedwars",
+      "versions": "1.21<26.4"
+    },
+    "clanwars": {
+      "name": "ClanWars",
+      "color": "#FF55FF",
+      "url": "https://laavenda.de/leaderboard/clanwars",
+      "command": "/games clanwars",
+      "versions": "1.21<26.4"
+    },
+    "skywars": {
+      "name": "SkyWars",
+      "color": "#55FFFF",
+      "url": "https://laavenda.de/leaderboard/skywars",
+      "command": "/games skywars",
+      "versions": "1.21<26.4"
+    },
+    "cores": {
+      "name": "Cores",
+      "color": "#00AAAA",
+      "url": "https://laavenda.de/leaderboard/cores",
+      "command": "/games cores",
+      "versions": "1.21<26.4"
+    },
+    "mlgrush": {
+      "name": "MLGRush",
+      "color": "#FFAA00",
+      "url": "https://laavenda.de/leaderboard/mlgrush",
+      "command": "/games mlgrush",
+      "versions": "1.21<26.4"
+    },
+    "knockbackffa": {
+      "name": "KnockbackFFA",
+      "color": "#FFFF55",
+      "url": "https://laavenda.de/leaderboard/knockbackffa",
+      "command": "/games knockbackffa",
+      "versions": "1.21<26.4"
+    }
+  },
+  "chat": {
+    "message_formats": [
+      "^(?:(?<rank>.+?) )??(?:§[a-fk-or0-9])*(?<sender>[a-zA-Z0-9_]{2,16})(?:§[a-fk-or0-9])* (?:§[a-fk-or0-9])*» (?:§[a-fk-or0-9])*(?<message>.*)$"
+    ]
+  },
+  "discord": {
+    "server_id": 1193988253712400487,
+    "rename_to_minecraft_name": false
+  },
+  "brand": {
+    "primary": "#B57EDC",
+    "background": "#B57EDC",
+    "text": "#160D1F"
+  },
+  "location": {
+    "city": "Helsinki",
+    "country": "Finland",
+    "country_code": "FI"
+  },
+  "user_stats": "https://laavenda.de/player/{userName}",
+  "command_delay": 3000,
+  "party": {
+    "invite": "/party invite {userName}",
+    "accept": "/party accept {userName}",
+    "leave": "/party leave",
+    "kick": "/party kick {userName}",
+    "disband": "/party disband",
+    "transfer": "/party promote {userName}"
+  }
+}
